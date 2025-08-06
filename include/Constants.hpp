@@ -1,0 +1,10 @@
+#ifndef CONSTANTS_HPP
+#define CONSTANTS_HPP
+
+const int SCREEN_WIDTH=1120;
+const int SCREEN_HEIGHT=700;
+const int TILE_SIZE=35;
+const int MAZE_ROWS=SCREEN_HEIGHT/TILE_SIZE;
+const int MAZE_COLS=SCREEN_WIDTH/TILE_SIZE;
+
+#endif
